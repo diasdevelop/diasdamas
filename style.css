@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: antiquewhite;
+}
+
+.container {
+    width: 100vw;
+    min-height: 100vh;
+    background-color: rgb(108, 95, 95);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tabuleiro {
+    width: 400px;
+    height: 400px;
+    background-color: rgb(219, 212, 6);
+    top: 20px;
+    justify-self: center;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+
+
+}
+
+.cb {
+
+    background-color: white;
+    color: white;
+}
+
+.cp {
+    background-color: white;
+    background-color: black;
+   
+    position: relative;
+}
+
+.pecaPreta {
+    width: 90%;
+    height: 90%;
+    border-radius: 50%;
+    background-color:rgb(31, 236, 20);border: 2px solid white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+}
+
+.pecaBranca {
+    width: 90%;
+    height: 90%;
+    border-radius: 50%;
+    background-color:orange;
+    border: 2px solid white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+}
